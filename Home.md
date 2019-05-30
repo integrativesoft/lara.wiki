@@ -11,7 +11,7 @@ Topics
 ------
 (documentation under construction)
 
-- Hello World sample application
+[[Sample Application]] - Hello World sample application
 - The IPage interface
 - Publishing pages
 - Editing the object document model

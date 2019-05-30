@@ -1,0 +1,43 @@
+Consider the MyPage class from the sample:
+
+```csharp
+class MyPage : IPage
+{
+    int counter = 0;
+
+    public Task OnGet(IPageContext context)
+    {
+        var button = Element.Create("button");
+        var text = new TextNode { Data = "Click me" };
+        button.AppendChild(text);
+        button.On("click", app =>
+        {
+            counter++;
+            text.Data = $"Clicked {counter} times";
+            return Task.CompletedTask;
+        });
+        context.Document.Body.AppendChild(button);
+        return Task.CompletedTask;
+    }
+}
+```
+
+Notice that the OnGet method receives an IPageContext parameter. This interface is defined as follows:
+
+```csharp
+public interface IPageContext
+{
+    HttpContext Http { get; }
+    Document Document { get; }
+    IJSBridge JSBridge { get; }
+}
+
+public interface IJSBridge
+{
+    void Submit(string javaScriptCode);
+}
+```
+The 3 components of `IPageContext` are the following:
+- `Http` exposes directly the [HttpContext](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.httpcontext?view=aspnetcore-2.2) class from ASP.NET Core.
+- `Document` is a reference to the HTML document in memory
+- `JSBridge` lets you submit JavaScript code to the client to execute

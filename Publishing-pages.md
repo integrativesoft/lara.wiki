@@ -13,5 +13,5 @@ LaraUI.Publish('/about', () => new MyAboutPage());
 ```
 
 The line above will associate each request on the address `'/about'` with a new instance of the `MyAboutPage`.
-- If a user opens two tabs on the same page, each of these will be served by a different instance of `MyAboutPage`.
+- If a user opens two browser tabs, each will be served by a different instance of `MyAboutPage`.
 - All subsequent events within each tab will remain under the same instance of `MyAboutPage`.

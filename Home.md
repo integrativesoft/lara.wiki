@@ -18,4 +18,4 @@ Topics
 - [[Events]] - Subscribing to events
 - [[Interoperability 1]] - Including and executing external JavaScript
 - [[Interoperability 2]] - Including Lara into your existing ASP.NET Core server
-- [[LaraBuilder]] - Using LaraBuilder to edit using a chained notation
+

@@ -9,15 +9,12 @@ Lara avoids page reloads by buffering the changes made on the server and flushin
 
 Topics
 ------
-(documentation under construction)
 
 - [[Sample Application]] - Hello World sample application
-- [[IPage interface]] - The IPage interface
-- Publishing pages
-- Editing the object document model
-- Subscribing to events
-- Publishing static content (e.g. styles, images)
-- Brief introduction to await/async programming
-- Including and executing external JavaScript
-- Using LaraBuilder to edit using a chained notation
-- Using Bootstrap to simplify styling
+- [[Publishing pages]] - Publishing web pages
+- [[IPageContext]] - The `IPageContext` parameter
+- [[Editing the DOM]] - Editing the object document model
+- [[Events]] - Subscribing to events
+- [[Static content]] - Publishing static content (e.g. styles, images)
+- [[Interoperability]] - Including and executing external JavaScript
+- [[LaraBuilder]] - Using LaraBuilder to edit using a chained notation

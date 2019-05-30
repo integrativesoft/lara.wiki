@@ -12,7 +12,7 @@ Topics
 (documentation under construction)
 
 - [[Sample Application]] - Hello World sample application
-- The IPage interface
+- [[IPage interface]] - The IPage interface
 - Publishing pages
 - Editing the object document model
 - Subscribing to events

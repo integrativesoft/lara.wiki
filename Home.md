@@ -12,9 +12,9 @@ Topics
 
 - [[Sample Application]] - Hello World sample application
 - [[Publishing pages]] - Publishing web pages
+- [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[IPageContext]] - The `IPageContext` parameter
 - [[Editing the DOM]] - Editing the object document model
 - [[Events]] - Subscribing to events
-- [[Static content]] - Publishing static content (e.g. styles, images)
 - [[Interoperability]] - Including and executing external JavaScript
 - [[LaraBuilder]] - Using LaraBuilder to edit using a chained notation

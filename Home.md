@@ -18,3 +18,4 @@ Topics
 - [[Events]] - Subscribing to events
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
+- [[GDPR]] - Compliant by default and without popups

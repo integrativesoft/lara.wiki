@@ -16,6 +16,6 @@ Topics
 - [[IPageContext]] - The `IPageContext` parameter
 - [[Editing the DOM]] - Editing the object document model
 - [[Events]] - Subscribing to events
-- [[Interoperability 1]] - Including and executing external JavaScript
+- [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 

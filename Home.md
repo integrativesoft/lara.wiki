@@ -17,5 +17,5 @@ Topics
 - [[Editing the DOM]] - Editing the object document model
 - [[Events]] - Subscribing to events
 - [[Interoperability 1]] - Including and executing external JavaScript
-- [[Interoperability 2]] - Including Lara into your existing ASP.NET Core server
+- [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 

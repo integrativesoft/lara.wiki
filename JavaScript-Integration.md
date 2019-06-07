@@ -1,6 +1,6 @@
-The main reason to want to execute JavaScript is to include 3rd party tools and libraries already available. This can range from simple things like a 'photo gallery' to more advanced apps like 'Google Maps'.
+One of the main reasons to execute JavaScript is to include 3rd party tools and libraries already available. This can range from simple things like a 'photo gallery' to more advanced apps like 'Google Maps'.
 
-There are different ways to include and execute JavaScript from Lara.
+There are different ways to include and execute JavaScript from Lara:
 
 - Include in your document a <script> tag that references a JavaScript file
 - Include your JavaScript code directly into your document JavaScript code

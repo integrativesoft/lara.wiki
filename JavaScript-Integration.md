@@ -43,7 +43,8 @@ class MyMessagePage : IPage
         var button = Element.Create("button", "mybutton");
         var text = new TextNode("test message");
         button.AppendChild(text);
-        button.SetAttribute("onclick", "LaraUI.sendMessage( { key: 'hello', data: 'mydata' } );");
+        button.SetAttribute("onclick",
+            "LaraUI.sendMessage( { key: 'hello', data: 'mydata' } );");
         context.Document.Body.AppendChild(button);
         context.JSBridge.OnMessage("hello", app =>
         {

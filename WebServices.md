@@ -14,7 +14,7 @@ And published with the method `LaraUI.Publish()`. Example:
 ```csharp
 LaraUI.Publish(new WebServiceContent
 {
-    Address = Address,
+    Address = "/myWS",
     Method = "GET",
     Factory = () => new MyWebService()
 });

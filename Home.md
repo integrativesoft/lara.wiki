@@ -18,5 +18,7 @@ Topics
 - [[Events]] - Subscribing to events
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
+- [[Session storage]] - Session storage tools
+- [[WebServices]] - Developing Web Services with Lara
 - [[GDPR]] - Comments on session cookie
 - [API Reference](https://laradoc.b-cdn.net/index.html) - API documentation

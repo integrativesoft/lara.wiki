@@ -20,7 +20,7 @@ LaraUI.Publish(new WebServiceContent
 });
 ```
 
-Here is an example of a JSON web service that receives two values X and Y in the request's body, and returns X+Y:
+Example of a JSON web service that receives X and Y in the request's body, and returns X+Y:
 
 ```csharp
 using System.Net;

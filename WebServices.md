@@ -1,5 +1,3 @@
-## Web Services
-
 Web Services are created by implementing the interface `IWebService`:
 
 ```csharp

@@ -1,4 +1,4 @@
-The `context` variable passed on page loads and events contains a `Session` property that stores a dictionary of keys and values. The `Session` class that exposes the following methods:
+The `context` variable passed on page loads and events contains a `Session` property that stores a dictionary of keys and values. This class exposes the following methods:
 
 - `void SaveValue(string key, string value)` stores a value under a given key.
 - `void RemoveValue(string key)` removes a key and its associated value.

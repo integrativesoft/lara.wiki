@@ -1,22 +1,28 @@
 ## Overview
 
-One of the main reasons to execute JavaScript is to include 3rd party tools and libraries already available. This can range from simple things like a 'photo gallery' to more advanced apps like 'Google Maps'.
+One of the main reasons to execute JavaScript is to include 3rd party JavaScript tools and libraries. Most of the interesting tools for the Web are in JavaScript.
 
 ## Include JavaScript in web pages
 
 There are different ways to include and execute JavaScript from Lara:
 
-- Include in your document a <script> tag that references a JavaScript file
-- Include your JavaScript code directly into your document JavaScript code
+- Include in your document <script> tags that references external JavaScript files
+- Include in your document <script> tags that directly contain JavaScript code
 - Call `context.JSBridge.Submit(javaScriptCode)` from your C# code
 
 To use Lara to host your own JavaScript files, check out [[Publishing files]].
 
 The `JSBridge.Submit` method receives a string with code and passes it to the client to execute:
 - The client executes the code after the server has finished processing the event that yielded the `Submit` call.
-- If there is more than one JSBridge.Submit call, they will be executed in the order that they were created.
+- If there is more than one `JSBridge.Submit` call, they will be executed in the order that they were created.
 
 For more information about inserting JavaScript into HTML documents, check this [page](https://stackoverflow.com/questions/13739568/how-do-i-link-a-javascript-file-to-a-html-file).
+
+## Note on recommended approach
+
+If you found JavaScript libraries that you're looking to include in your project, we recommend that you avoid the temptation of writing complex code inside `JSBridge.Submit` calls.
+
+Instead, develop the code that deals with 3rd party JavaScript libraries in TypeScript/JavaScript files, and use `JSBridge.Submit` with one-line calls into your functions.
 
 ## Trigger server-side events from JavaScript
 

@@ -18,6 +18,8 @@ LaraUI.Publish(new WebServiceContent
 });
 ```
 
+Web services can also be published by decorating the class with the `LaraWebService` atribute, and calling `LaraUI.PublishAssemblies()`.
+
 Example of a JSON web service that receives X and Y in the request's body, and returns X+Y:
 
 ```csharp

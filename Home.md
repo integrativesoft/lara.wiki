@@ -21,4 +21,4 @@ Topics
 - [[Session storage]] - Session storage tools
 - [[Publishing Web Services]] - Developing Web Services with Lara
 - [[GDPR]] - Comments on session cookie
-- [API Reference](https://laradoc.b-cdn.net/0.4.12/index.html) - API documentation
+- [API Reference](https://laradoc.b-cdn.net/0.5.0/index.html) - API documentation

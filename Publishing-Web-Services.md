@@ -50,9 +50,10 @@ namespace Integrative.Lara.Samples
     {
         public Task<string> Execute()
         {
-            if (!LaraUI.JSON.TryParse<MyRequest>(LaraUI.Service.RequestBody, out var request))
+            var text = LaraUI.Service.RequestBody;
+            if (!LaraUI.JSON.TryParse<MyRequest>(text, out var request))
             {
-                context.StatusCode = HttpStatusCode.BadRequest;
+                LaraUI.Service.StatusCode = HttpStatusCode.BadRequest;
                 return Task.FromResult(string.Empty);
             }
             var response = new MyResponse

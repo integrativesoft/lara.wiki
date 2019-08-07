@@ -5,7 +5,7 @@ class MyPage : IPage
 {
     int counter = 0;
 
-    public Task OnGet(IPageContext context)
+    public Task OnGet()
     {
         var button = Element.Create("button");
         var text = new TextNode { Data = "Click me" };
@@ -16,7 +16,7 @@ class MyPage : IPage
             text.Data = $"Clicked {counter} times";
             return Task.CompletedTask;
         });
-        context.Document.Body.AppendChild(button);
+        LaraUI.Page.Document.Body.AppendChild(button);
         return Task.CompletedTask;
     }
 }
@@ -25,7 +25,7 @@ class MyPage : IPage
 The following lines associate code with an event:
 
 ```csharp
-        button.On("click", app =>
+        button.On("click", () =>
         {
             counter++;
             text.Data = $"Clicked {counter} times";
@@ -36,10 +36,10 @@ The following lines associate code with an event:
 The method `On` associates code with an event of an element. The syntax is the following:
 
 ```csharp
-On(string eventName, Func<IPageContext, Task> handler)
+On(string eventName, Func<Task> handler)
 ```
 
-If you are new to async/await programming, simply follow the example and  return `Task.CompletedTask` at the end.
+If you are new to async/await programming, check out this [link](https://stackoverflow.com/questions/14177891/can-somebody-please-explain-async-await)
 
 A list of events available can be found [here](https://www.w3schools.com/tags/ref_eventattributes.asp).
 

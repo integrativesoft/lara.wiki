@@ -3,7 +3,7 @@ Web Services are created by implementing the interface `IWebService`:
 ```csharp
 public interface IWebService
 {
-    Task<string> Execute(IWebServiceContext context);
+    Task<string> Execute();
 }
 ```
 
@@ -48,9 +48,9 @@ namespace Integrative.Lara.Samples
 
     class MyWebService : IWebService
     {
-        public Task<string> Execute(IWebServiceContext context)
+        public Task<string> Execute()
         {
-            if (!LaraUI.JSON.TryParse<MyRequest>(context.RequestBody, out var request))
+            if (!LaraUI.JSON.TryParse<MyRequest>(LaraUI.Service.RequestBody, out var request))
             {
                 context.StatusCode = HttpStatusCode.BadRequest;
                 return Task.FromResult(string.Empty);

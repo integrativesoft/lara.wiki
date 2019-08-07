@@ -7,7 +7,7 @@ class MyPage : IPage
 {
     int counter = 0;
 
-    public Task OnGet(IPageContext context)
+    public Task OnGet()
     {
         var button = Element.Create("button");
         var text = new TextNode { Data = "Click me" };
@@ -18,13 +18,13 @@ class MyPage : IPage
             text.Data = $"Clicked {counter} times";
             return Task.CompletedTask;
         });
-        context.Document.Body.AppendChild(button);
+        LaraUI.Page.Document.Body.AppendChild(button);
         return Task.CompletedTask;
     }
 }
 ```
 
-The method `OnGet` receives the parameter `context`, which holds a reference to the `Document` being built. Initially, the Document includes only the minimum nodes required for an empty page. Then the document is edited by populating its tree with nodes.
+Initially, the Document includes only the minimum nodes required for an empty page. Then the document is edited by populating its tree with nodes.
 
 ## Node structure
 

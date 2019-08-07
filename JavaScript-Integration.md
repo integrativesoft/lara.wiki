@@ -44,17 +44,17 @@ class MyMessagePage : IPage
 {
     public string Received { get; private set; }
 
-    public Task OnGet(IPageContext context)
+    public Task OnGet()
     {
         var button = Element.Create("button", "mybutton");
         var text = new TextNode("test message");
         button.AppendChild(text);
         button.SetAttribute("onclick",
             "LaraUI.sendMessage( { key: 'hello', data: 'mydata' } );");
-        context.Document.Body.AppendChild(button);
-        context.JSBridge.OnMessage("hello", app =>
+        LaraUI.Page.Document.Body.AppendChild(button);
+        LaraUI.Page.JSBridge.OnMessage("hello", () =>
         {
-            Received = app.JSBridge.EventData;
+            Received = LaraUI.Page.JSBridge.EventData;
             return Task.CompletedTask;
         });
         return Task.CompletedTask;

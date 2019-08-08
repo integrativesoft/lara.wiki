@@ -19,6 +19,6 @@ Topics
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 - [[Session storage]] - Session storage tools
-- [[Publishing Web Services]] - Developing Web Services with Lara
+- [[Web Services development]] - Developing Web Services with Lara
 - [[GDPR]] - Comments on session cookie
 - [API Reference](https://laradoc.b-cdn.net/0.5.0/index.html) - API documentation

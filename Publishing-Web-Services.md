@@ -51,7 +51,7 @@ namespace Integrative.Lara.Samples
         public Task<string> Execute()
         {
             var text = LaraUI.Service.RequestBody;
-            var request = LaraUI.JSON.Parse<MyRequest>(text);  // replies HTTP bad request if parse fails
+            var request = LaraUI.JSON.Parse<MyRequest>(text); // replies HTTP bad request if parse fails
             var response = new MyResponse
             {
                 Total = request.X + request.Y

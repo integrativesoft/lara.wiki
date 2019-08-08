@@ -53,7 +53,7 @@ namespace Integrative.Lara.Samples
             // RequestBody is a string with the request's body
             var text = LaraUI.Service.RequestBody;
 
-            // replies HTTP bad request if parse fails
+            // Parse: replies HTTP bad request if parse fails
             var request = LaraUI.JSON.Parse<MyRequest>(text);
 
             // create response

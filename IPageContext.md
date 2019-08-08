@@ -22,7 +22,9 @@ class MyPage : IPage
 }
 ```
 
-Notice that the OnGet method uses the LaraUI.Page property. This property is local within the current asynchronous control flow (i.e. the current request on the server). Its interface is defined as follows:
+Notice that the OnGet method uses the LaraUI.Page property. This property is local within the current asynchronous control flow (i.e. the current request on the server).
+
+Its interface is defined as follows:
 
 ```csharp
 public interface IPageContext

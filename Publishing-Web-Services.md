@@ -1,24 +1,8 @@
-Web Services are created by implementing the interface `IWebService`:
+Web Services are created by:
+- implementing the interface `IWebService`.
+- decorating the class with the `LaraWebService` attribute.
 
-```csharp
-public interface IWebService
-{
-    Task<string> Execute();
-}
-```
-
-And published with the method `LaraUI.Publish()`. Example:
-
-```csharp
-LaraUI.Publish(new WebServiceContent
-{
-    Address = "/myWS",
-    Method = "GET",
-    Factory = () => new MyWebService()
-});
-```
-
-Web services can also be published by decorating the class with the `LaraWebService` atribute, and calling `LaraUI.PublishAssemblies()`.
+Classes decorated with the `LaraWebService` attribute published with the method `LaraUI.PublishAssemblies()`. Alternatively, you can use `Lara.Publish(...)` to pick individual classes to publish.
 
 Example of a JSON web service that receives X and Y in the request's body, and returns X+Y:
 
@@ -46,6 +30,7 @@ namespace Integrative.Lara.Samples
         public int Total { get; set; }
     }
 
+    [LaraWebService(Address = "/myWS", ContentType = "application/json", Method = "GET")]
     class MyWebService : IWebService
     {
         public Task<string> Execute()

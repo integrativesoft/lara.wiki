@@ -1,6 +1,6 @@
 Lara has built-in support for reactive programming.
 
-The following lines illustrates what reactive programming means in Lara:
+The following lines illustrate what reactive programming means in Lara:
 
 ```csharp
 // simple assignment: copies the value once when executed

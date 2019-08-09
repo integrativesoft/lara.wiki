@@ -29,3 +29,4 @@ The following files have examples of Reactive programming:
 - [List of objects example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/RactiveCollectionPage.cs)
 - [Model feed example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveFeedPage.cs)
 
+These are available to execute in the [SampleProject](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) project.

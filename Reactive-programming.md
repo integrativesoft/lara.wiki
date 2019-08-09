@@ -25,7 +25,7 @@ The `LaraBuilder` class has its corresponding binding methods.
 
 The following files have examples of Reactive programming:
 
-[Simple counter example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveSimplePage.cs)
-[List of objects example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/RactiveCollectionPage.cs)
-[Model feed example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveFeedPage.cs)
+- [Simple counter example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveSimplePage.cs)
+- [List of objects example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/RactiveCollectionPage.cs)
+- [Model feed example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveFeedPage.cs)
 

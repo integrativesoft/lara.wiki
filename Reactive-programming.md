@@ -11,6 +11,21 @@ nameInput.BindAttribute("value", myData, x => x.Name);
 
 ```
 
+Lara relies on .NET's framework interface `INotifyPropertyChanged` to detect changes in the source data. To automate property change notifications, Lara provides the class `BindableBase` to inherit from. Here is an example:
+
+```csharp
+class SimpleData : BindableBase
+{
+    int _counter;
+
+    public int Counter
+    {
+        get => _counter;
+        set => SetProperty(ref _counter, value);  // raises event for modified property
+    }
+}
+```
+
 Elements offer the following methods to bind to models:
 - `Bind`: allows to specify a generic action to execute whenever the model is modified.
 - `BindAttribute`: assign a property to an attribute

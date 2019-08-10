@@ -16,6 +16,7 @@ Topics
 - [[IPageContext]] - The `IPageContext` parameter
 - [[Editing the DOM]] - Editing the object document model
 - [[Events]] - Subscribing to events
+- [[Server-side events]] - Triggering events from the server
 - [[Reactive programming]] - Built-in reactive programming
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server

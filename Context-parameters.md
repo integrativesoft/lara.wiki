@@ -43,3 +43,26 @@ The 4 components of `IPageContext` are the following:
 - `Document` is a reference to the HTML document in memory
 - `JSBridge` lets you submit JavaScript code to the client to execute
 - `Navigation` exposes methods related to browser navigation
+
+### Service context
+
+Similarly to `LaraUI.Page`, when executing web services we have access to the `LaraUI.Service` context variable.
+
+The property `LaraUI.Service` implements `IWebServiceContext` with the following members:
+
+```csharp
+public interface IWebServiceContext
+{
+    HttpContext Http { get; }
+    string RequestBody { get; }
+    HttpStatusCode { get; set; }
+    bool TryGetSession(out Session session);
+}
+```
+
+The 4 components above are the following:
+
+- `Http` is the HttpContext variable from ASP.NET Core
+- `RequestBody` returns the body of the web service's request
+- `HttpStatusCode` allows to specify an HTTP status to reply to the client
+- `TryGetSession` returns a Session instance for web service calls that correspond with an open browser tab

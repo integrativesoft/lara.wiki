@@ -1,3 +1,5 @@
+### Page context
+
 Consider the MyPage class from the sample:
 
 ```csharp

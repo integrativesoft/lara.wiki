@@ -1,5 +1,7 @@
 ## Overview
 
+Note: This page covers the basic building blocks for building a document tree. There are more tools available, particularly the [[LaraBuilder]] class, [[Reactive programming]] for binding properties, and [[Web Components]] for modularity.
+
 Consider the following code:
 
 ```csharp

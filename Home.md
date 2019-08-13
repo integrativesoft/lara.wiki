@@ -11,7 +11,6 @@ Topics
 ------
 
 - [[Sample Application]] - Hello World sample application
-- [[Publishing pages]] - Publishing web pages
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Context parameters]] - The `LaraUI.Page` and `LaraUI.Service` context variables
 - [[Editing the DOM]] - Editing the object document model

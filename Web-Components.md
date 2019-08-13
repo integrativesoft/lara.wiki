@@ -11,7 +11,7 @@ For example, you could create an element that uses the tag `<address-field>` and
 Here is a summary of the steps to create a Web Component:
 
 1) Create a new class that derives from `WebComponent`.
-2) Add the `LaraWebComponent` attribute to the class.
+2) Add the `LaraWebComponent` attribute to the class. (The `LaraUI.PublishAssemblies` method registers decorated classes.)
 3) Create a parameterless constructor that calls the base constructor with your custom tag (e.g. "address-field")
 4) In the constructor, call `AttachShadow()` to create a 'shadow'. This 'shadow' is the actual element tree that will be shown in the browser instead of your custom tag. Add elements inside the `ShadowRoot` element.
 5) Create properties for your element.

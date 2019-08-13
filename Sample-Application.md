@@ -24,7 +24,7 @@ namespace SampleProject
             string address = LaraUI.GetFirstURL(host);
             Console.WriteLine($"Server listening in {address}.");
 
-            // Launch browser tab. Alternatively, comment out and direct the user to localhost:8181.
+            // (optional) Launch browser tab
             LaraUI.LaunchBrowser(address);
             
             // Wait for termination.

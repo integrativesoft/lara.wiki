@@ -10,27 +10,30 @@ namespace SampleProject
     {
         static async Task Main()
         {
-            Console.WriteLine("Starting...");
+            // Load classes decorated with Lara attributes.
+            LaraUI.PublishAssemblies();  // alternatively, use LaraUI.Publish(..) to pick individual classes
 
-            // create home page
-            LaraUI.Publish("/", () => new MyPage());
+            // Start web server.
+            var host = await LaraUI.StartServer(new StartServerOptions
+            {
+                Port = 8181,  // alternatively, leave as 0 to assign dynamic port
+                AllowLocalhostOnly = true  // accept connection from current machine only (default)
+            });
 
-            // start web server
-            var host = await LaraUI.StartServer();
-
-            // write address in console
+            // Write address in console.
             string address = LaraUI.GetFirstURL(host);
             Console.WriteLine($"Server listening in {address}.");
 
-            // launch browser tab
+            // Launch browser tab. Alternatively, comment out and direct the user to localhost:8181.
             LaraUI.LaunchBrowser(address);
-
-            // wait for termination
+            
+            // Wait for termination.
             Console.WriteLine("Press Ctrl+C to terminate");
             await host.WaitForShutdownAsync();
         }
     }
 
+    [LaraPage(Address = "/")]
     class MyPage : IPage
     {
         int counter = 0;
@@ -38,8 +41,7 @@ namespace SampleProject
         public Task OnGet()
         {
             var button = Element.Create("button");
-            var text = new TextNode { Data = "Click me" };
-            button.AppendChild(text);
+            button.AppendText("Click me");
             button.On("click", app =>
             {
                 counter++;
@@ -52,9 +54,10 @@ namespace SampleProject
     }
 }
 ```
+
 Notice in the sample code above:
 - The class `MyPage` represents our sample page, it implements the `IPage` interface.
 - The method `OnGet` creates the HTML document by adding elements and text nodes to it.
-- The method `LaraUI.Publish` associates each request on the home address `/` with a new instance of `MyPage`.
+- The method `LaraUI.PublishAssemblies` picks up classed decorated with attributes and loads them on the web server.
 - The method `LaraUI.LaunchBrowser` opens a new tab in the user's default browser. Not needed if creating a website.
 - The statement `button.On` associates code to a given event.

@@ -1,7 +1,5 @@
 ### Overview
 
-** NOTE: WEB COMPONENTS ARE BEING TESTED AND NOT YET PUBLISHED IN THE LATEST NUGET PACKAGE **
-
 Web Components are custom elements with their custom tag name, layout and behavior.
 
 For example, you could create an element that uses the tag `<address-field>` and includes street, town and zip code fields with their labels, along with the code to populate the town after the user enters the zip code.

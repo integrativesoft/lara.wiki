@@ -11,7 +11,7 @@ The reason for enabling server-side events manually is scalability. Server-side 
 To trigger a server-side event, we call the `StartServerEvent` method within an `using` block:
 
 ```csharp
-using (var access = _button.Document.StartServerEvent())
+using (var access = _myButton.Document.StartServerEvent())
 {
     // ...
     // code to modify the page

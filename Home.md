@@ -24,4 +24,4 @@ Topics
 - [[Web Services development]] - Developing Web Services with Lara
 - [[Web Components]] - Developing Web Components
 - [[GDPR]] - Comments on session cookie
-- [API Reference](https://laradoc.b-cdn.net/0.5.3/index.html) - API documentation
+- [API Reference](https://laradoc.b-cdn.net/0.5.5/index.html) - API documentation

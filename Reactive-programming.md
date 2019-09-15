@@ -38,10 +38,6 @@ Elements offer the following methods to bind to models:
 
 The `LaraBuilder` class has its corresponding binding methods.
 
-The following files have examples of Reactive programming:
-
-- [Simple counter example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveSimplePage.cs)
-- [List of objects example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/RactiveCollectionPage.cs)
-- [Model feed example](https://github.com/integrativesoft/lara/blob/master/src/SampleProject/ReactiveFeedPage.cs)
+See examples of Reactive programming [here](https://github.com/integrativesoft/lara/tree/master/src/SampleProject/Reactive)
 
 These are available to execute in the [SampleProject](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) project.

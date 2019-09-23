@@ -4,6 +4,11 @@ To create a sample application:
 - In the program.cs file, paste the following code:
 
 ```csharp
+using Integrative.Lara;
+using Microsoft.AspNetCore.Hosting;
+using System;
+using System.Threading.Tasks;
+
 namespace SampleProject
 {
     class Program

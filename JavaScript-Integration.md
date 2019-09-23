@@ -29,12 +29,18 @@ Instead, develop the code that deals with 3rd party JavaScript libraries in Type
 As of version 0.4.8, it's possible to trigger server-side events from the client in JavaScript by calling `LaraUI.sendMessage(...)`. This function receives an object with the following specification:
 ```typescript
 export interface MessageOptions {
-    key: string;         // string that identifies the event
-    data?: string;       // optional data string
-    block?: boolean;     // optional: block the UI while sending?
+    key: string;                // string that identifies the event
+    data?: string;              // optional data string
+    block?: boolean;            // optional: block the UI while sending?
     blockElementId?: string;    // optional: when blocking, block only a specific element
     blockHtml?: string;         // optional: override HTML shown when blocking
 }
+
+export interface LaraUiInterface {
+    sendMessage: (options: MessageOptions) => void;
+}
+
+export const LaraUI = window['LaraUI'] as LaraUiInterface;
 ```
 In order to listen on the server to these custom events, we register them with the method `context.JSBridge.OnMessage`.
 

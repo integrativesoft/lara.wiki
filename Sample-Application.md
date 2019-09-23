@@ -42,7 +42,7 @@ namespace SampleProject
         {
             var button = Element.Create("button");
             button.SetInnerText("Click me");
-            button.On("click", app =>
+            button.On("click", () =>
             {
                 counter++;
                 button.SetInnerText($"Clicked {counter} times");

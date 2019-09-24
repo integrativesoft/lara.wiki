@@ -33,7 +33,7 @@ This approach fits a scenario where your web server is hosted with ASP.NET Core,
 
 Approach 3: Static content with CDN
 -----------------------------------
-Content Delivery Networks make the files available on a worldwide network of servers, and each request is served by a nearby source. This ensures a low latency and very high availability, while also reducing the load on your application server.
+Content Delivery Networks make the files available on a worldwide network of servers, and each request is served by a geographically nearby server. This ensures a low latency and very high availability, while also reducing the load on your application server.
 
 CDNs allow you to either upload the files directly to them, or configure some mapping where they keep their copies updated by looking up copies that you are hosting. In that case, this approach can be used in combination with the other two.
 

@@ -11,10 +11,9 @@ Here is a summary of the steps to create a Web Component:
 1) Create a new class that derives from `WebComponent`.
 2) Add the `LaraWebComponent` attribute to the class. (The `LaraUI.PublishAssemblies` method registers decorated classes.)
 3) Create a parameterless constructor that calls the base constructor with your custom tag (e.g. "address-field")
-4) In the constructor, call `AttachShadow()` to create a 'shadow'. This 'shadow' is the actual element tree that will be shown in the browser instead of your custom tag. Add elements inside the `ShadowRoot` element.
-5) Create properties for your element.
-6) Optionally, override the methods `GetObservedAttributes` and `OnAttributeChanged` to observe whenever consumers of your element change its attributes.
-7) Optionally, add within the shadow tree `Slot` elements. Slots are placeholders for the consumers to insert their own elements inside. Example: you create a control that represents a tab pages control, and each Tab has a slot to insert its contents.
+4) Create properties for your element, and add elements to the `ShadowRoot` element of your component. The ShadowRoot element is a placeholder that contains the elements that you want the component to show on screen.
+5) Optionally, override the methods `GetObservedAttributes` and `OnAttributeChanged` to observe whenever consumers of your element change its attributes.
+6) Optionally, add within the shadow tree `Slot` elements. Slots are placeholders for the consumers to insert their own elements inside. Example: you create a control that represents a tab pages control, and each Tab has a slot to insert its contents.
 
 ### Sample code available
 

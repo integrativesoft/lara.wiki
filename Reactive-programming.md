@@ -14,7 +14,7 @@ nameInput.BindAttribute("value", myData, x => x.Name);
 Lara relies on .NET's framework interface `INotifyPropertyChanged` to detect changes in the source data. To automate property change notifications, Lara provides the class `BindableBase` to inherit from. Here is an example:
 
 ```csharp
-class SimpleData : BindableBase
+class MySimpleData : BindableBase
 {
     int _counter;
 

@@ -29,9 +29,11 @@ class MySimpleData : BindableBase
 Elements offer the following methods to bind to models:
 - `Bind`: allows to specify a generic action to execute whenever the model is modified.
 - `BindAttribute`: assign a property to an attribute
+- `BindFlagAttribute`: assign a property to a boolean attribute
 - `UnbindAttribute`: remove bindings for an attribute
 - `BindInnerText`: assign a property as the element's inner text (i.e. a child text node is created)
 - `UnbindInnerText`: removes bindings for inner text
+- `BindToggleClass`: adds/removes an element class based on a boolean value
 - `BindChildren`: populates the list of child elements based on an observable collection
 - `UnbindChildren`: removes bindings for children
 - `UnbindAll`: removes all bindings for the element.

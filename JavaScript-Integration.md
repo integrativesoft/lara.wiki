@@ -34,7 +34,7 @@ export interface MessageOptions {
     block?: boolean;            // optional: block the UI while sending?
     blockElementId?: string;    // optional: when blocking, block only a specific element
     blockHtml?: string;         // optional: override HTML shown when blocking
-    longRunning?: boolean;      // optional: long-running event (version 0.5.10+)
+    longRunning?: boolean;      // optional: long-running event (version 0.5.11+)
 }
 
 export interface LaraUiInterface {

@@ -3,7 +3,7 @@ To create a sample application:
 - Add the NuGet package Integrative.Lara
 - In the program.cs file, paste the following code:
 
-Lara uses asynchronous programming. If you're new to async/await, there is a quick guide [here](https://medium.com/@pablocarbonell/c-asynchronous-quick-guide-e8f6e365364e)
+Lara uses asynchronous programming. If you're new to async/await, there is a quick guide [here](https://medium.com/@pablocarbonell/c-asynchronous-quick-guide-e8f6e365364e).
 
 ```csharp
 using Integrative.Lara;

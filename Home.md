@@ -11,10 +11,10 @@ Topics
 ------
 
 - [[Sample Application]] - Hello World sample application
-- [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Context parameters]] - The `LaraUI.Page` and `LaraUI.Service` context variables
 - [[Editing the DOM]] - Editing the object document model
 - [[LaraBuilder]] - Editing the object document model with `LaraBuilder`
+- [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Events]] - Subscribing to events
 - [[Server-side events]] - Triggering events from the server
 - [[Reactive programming]] - Built-in reactive programming

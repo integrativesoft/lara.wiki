@@ -16,8 +16,8 @@ Topics
 - [[LaraBuilder]] - Editing the object document model with `LaraBuilder`
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Events]] - Subscribing to events
-- [[Server-side events]] - Triggering events from the server
 - [[Reactive programming]] - Built-in reactive programming
+- [[Server-side events]] - Triggering events from the server
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 - [[Session storage]] - Session storage tools

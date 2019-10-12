@@ -11,17 +11,52 @@ nameInput.BindAttribute("value", myData, x => x.Name);
 
 ```
 
-Lara relies on .NET's framework interface `INotifyPropertyChanged` to detect changes in the source data. To automate property change notifications, Lara provides the class `BindableBase` to inherit from. Here is an example:
+Here is a sample data model:
 
 ```csharp
-class MySimpleData : BindableBase
+class SimpleData : BindableBase
 {
     int _counter;
 
     public int Counter
     {
         get => _counter;
-        set => SetProperty(ref _counter, value);  // raises event for modified property
+        set => SetProperty(ref _counter, value);
+    }
+
+    public void IncreaseCounter()
+    {
+        Counter++;
+    }
+}
+```
+
+And here is a web page binding to the data model:
+
+```csharp
+[LaraPage(Address = PageAddress)]
+class ReactiveSimplePage : IPage
+{
+    public const string PageAddress = "/reactor1";
+
+    readonly SimpleData _data = new SimpleData();
+
+    public Task OnGet()
+    {
+        var document = LaraUI.Page.Document;
+        var builder = new LaraBuilder(document.Body);
+        builder.Push("div", "p-2")
+            .Push("span")
+                .BindInnerText(_data, x => x.Counter.ToString())
+            .Pop()
+        .Pop()
+        .Push("div", "p-2")
+            .Push("button", "btn btn-primary")
+                .On("click", () => _data.IncreaseCounter())
+                .AppendText("increase")
+            .Pop()
+        .Pop();
+        return Task.CompletedTask;
     }
 }
 ```

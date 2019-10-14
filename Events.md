@@ -36,10 +36,14 @@ The following lines associate code with an event:
 The method `On` associates code with an event of an element. The syntax is the following:
 
 ```csharp
+// bind with default settings
 On(string eventName, Func<Task> handler)
+
+// bind with options
+On(EventSettings settings)
 ```
 
-If you are new to async/await programming, check out this [link](https://stackoverflow.com/questions/14177891/can-somebody-please-explain-async-await)
+If you are new to async/await programming, check out this quick [tutorial](https://medium.com/@pablocarbonell/c-asynchronous-quick-guide-e8f6e365364e).
 
 A list of events available can be found [here](https://www.w3schools.com/tags/ref_eventattributes.asp).
 

@@ -22,17 +22,6 @@ class MyPage : IPage
 }
 ```
 
-The following lines associate code with an event:
-
-```csharp
-        button.On("click", () =>
-        {
-            counter++;
-            text.Data = $"Clicked {counter} times";
-            return Task.CompletedTask;
-        });
-```
-
 The method `On` associates code with an event of an element. The syntax is the following:
 
 ```csharp

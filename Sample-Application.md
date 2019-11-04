@@ -7,8 +7,6 @@ Lara uses asynchronous programming. If you're new to async/await, there is a qui
 
 ```csharp
 using Integrative.Lara;
-using Microsoft.AspNetCore.Hosting;
-using System;
 using System.Threading.Tasks;
 
 namespace SampleProject
@@ -35,11 +33,11 @@ namespace SampleProject
         public Task OnGet()
         {
             var button = Element.Create("button");
-            button.SetInnerText("Click me");
+            button.InnerText = "Click me";
             button.On("click", () =>
             {
                 counter++;
-                button.SetInnerText($"Clicked {counter} times");
+                button.InnerText = $"Clicked {counter} times";
                 return Task.CompletedTask;
             });
             LaraUI.Page.Document.Body.AppendChild(button);

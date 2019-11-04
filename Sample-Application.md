@@ -20,8 +20,8 @@ namespace SampleProject
             using var app = new Application();
             await app.Start(new StartServerOptions
             {
-                Mode = ApplicationMode.BrowserApp,   // launches web browser and terminates when closed
-                PublishAssembliesOnStart = true,     // searches for classes with 'Lara' attributes
+                Mode = ApplicationMode.BrowserApp,
+                PublishAssembliesOnStart = true,
             });
             await app.WaitForShutdown();
         }

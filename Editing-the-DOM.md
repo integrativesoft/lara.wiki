@@ -40,14 +40,7 @@ In the example, the document's `body` element contains a `button` element:
 context.Document.Body.AppendChild(button);
 ```
 
-Nodes hold a reference to their corresponding `ParentElement` and `Document`.
-
-and the button contains a text node:
-
-```csharp
-var text = new TextNode { Data = "Click me" };
-button.AppendChild(text);
-```
+Nodes maintain a reference to their corresponding `ParentElement` and `Document` properties.
 
 ## Creating nodes
 

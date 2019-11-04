@@ -1,6 +1,7 @@
 Consider our sample code:
 
 ```csharp
+[LaraPage(Address = "/")]
 class MyPage : IPage
 {
     int counter = 0;
@@ -8,12 +9,11 @@ class MyPage : IPage
     public Task OnGet()
     {
         var button = Element.Create("button");
-        var text = new TextNode { Data = "Click me" };
-        button.AppendChild(text);
-        button.On("click", app =>
+        button.InnerText = "Click me";
+        button.On("click", () =>
         {
             counter++;
-            text.Data = $"Clicked {counter} times";
+            button.InnerText = $"Clicked {counter} times";
             return Task.CompletedTask;
         });
         LaraUI.Page.Document.Body.AppendChild(button);

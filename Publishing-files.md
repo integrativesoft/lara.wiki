@@ -14,14 +14,16 @@ Approach 1: Static content in Lara
 The syntax for publishing static content through Lara is the following:
 
 ```csharp
-LaraUI.Publish(string address, StaticContent content)
+app.PublishFile(string address, StaticContent content);
 ```
 
 Example:
-```csharp
+```sharp
+using var app = new Application(); // our 'app' instance at the beginning
+[...]
 var bytes = File.ReadAllBytes("Background.jpg");
 var content = new StaticContent(bytes, ContentTypes.ImageJpeg);
-LaraUI.Publish('/background.jpg', content);
+app.PublishFile('/background.jpg', content);
 ```
 When you publish with Lara, Lara will automatically:
 - Generate an eTag for caching and use the corresponding HTTP headers.

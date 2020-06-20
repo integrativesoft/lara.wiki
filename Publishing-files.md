@@ -4,7 +4,7 @@ Overview
 Some of the content on web pages is static content, such as images or stylesheet files.
 
 There are 3 possible approaches to publish static files:
-- Using the `Publish` method to host static content through Lara.
+- Using the `PublishFile` method to host static content through Lara.
 - Using your own ASP.NET Core server to serve static files.
 - Using Content Delivery Networks (CDN) providers.
 

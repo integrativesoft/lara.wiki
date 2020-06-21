@@ -30,7 +30,8 @@ namespace Integrative.Lara.Samples
         public int Total { get; set; }
     }
 
-    [LaraWebService(Address = "/myWS", ContentType = "application/json", Method = "GET")]
+    [LaraWebService(Address = "/myWS",
+        ContentType = "application/json", Method = "GET")]
     class MyWebService : IWebService
     {
         public Task<string> Execute()

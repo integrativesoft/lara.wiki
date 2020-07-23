@@ -18,7 +18,7 @@ namespace SampleProject
             using var app = new Application();
             await app.Start(new StartServerOptions
             {
-                Mode = ApplicationMode.BrowserApp,
+                Port = 8182,
                 PublishAssembliesOnStart = true,
             });
             await app.WaitForShutdown();
@@ -46,6 +46,8 @@ namespace SampleProject
     }
 }
 ```
+
+After running, open a browser at http://localhost:8182.
 
 Notice in the sample code above:
 - The class `MyPage` represents our sample page, it implements the `IPage` interface.

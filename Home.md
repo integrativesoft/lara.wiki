@@ -5,7 +5,6 @@ Introduction to user interface development
 
 - [[Hello World app]] - Hello World sample application
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
-- [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 
 Introduction to web service development
 ---------------------------------------

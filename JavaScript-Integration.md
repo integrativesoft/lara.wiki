@@ -1,6 +1,6 @@
 ## Overview
 
-One of the main reasons to execute JavaScript is to include 3rd party JavaScript tools and libraries. Most of the interesting tools for the Web are in JavaScript.
+One of the main reasons to execute JavaScript is to include 3rd party JavaScript tools and libraries.
 
 ## Include JavaScript in web pages
 

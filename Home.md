@@ -11,7 +11,6 @@ Introduction to user interface development
 ------------------------------------------
 
 - [[Sample Application]] - Hello World sample application
-- [[Editing the DOM]] - Editing the object document model
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Events]] - Subscribing to events
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server

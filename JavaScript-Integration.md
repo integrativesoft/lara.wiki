@@ -2,7 +2,7 @@
 
 One of the main reasons to execute JavaScript is to include 3rd party JavaScript tools and libraries.
 
-## Include JavaScript in web pages
+## Including JavaScript in web pages
 
 There are different ways to include and execute JavaScript from Lara:
 
@@ -18,13 +18,7 @@ The `JSBridge.Submit` method receives a string with code and passes it to the cl
 
 For more information about inserting JavaScript into HTML documents, check this [page](https://stackoverflow.com/questions/13739568/how-do-i-link-a-javascript-file-to-a-html-file).
 
-## Note on recommended approach
-
-If you found JavaScript libraries that you're looking to include in your project, we recommend that you avoid the temptation of writing complex code inside `JSBridge.Submit` calls.
-
-Instead, develop the code that deals with 3rd party JavaScript libraries in TypeScript/JavaScript files, and use `JSBridge.Submit` with one-line calls into your functions.
-
-## Trigger server-side events from JavaScript
+## Triggering server-side events from JavaScript
 
 It's possible to trigger server-side events from the client in JavaScript by calling `LaraUI.sendMessage(...)`. This function receives an object with the following specification:
 ```typescript

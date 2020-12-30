@@ -6,7 +6,7 @@ Lara supports development of both user interfaces and web services.
 Introduction to user interface development
 ------------------------------------------
 
-- [[Sample Application]] - Hello World sample application
+- [[Hello World app]] - Hello World sample application
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 

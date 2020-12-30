@@ -4,6 +4,7 @@ Introduction to user interface development
 ------------------------------------------
 
 - [[Hello World app]] - Hello World sample application
+- [Sample Project](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) - Sample project with more examples
 
 Introduction to web service development
 ---------------------------------------

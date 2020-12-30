@@ -4,7 +4,6 @@ Introduction to user interface development
 ------------------------------------------
 
 - [[Hello World app]] - Hello World sample application
-- [[Publishing files]] - Publishing static content (e.g. styles, images)
 
 Introduction to web service development
 ---------------------------------------
@@ -12,6 +11,7 @@ Introduction to web service development
 
 Advanced topics
 ---------------
+- [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Session storage]] - Session storage tools
 - [[Server-side events]] - Triggering events from the server
 - [[JavaScript Integration]] - Including and executing external JavaScript

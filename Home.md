@@ -12,7 +12,6 @@ Introduction to user interface development
 
 - [[Sample Application]] - Hello World sample application
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
-- [[Events]] - Subscribing to events
 - [[ASP.NET Core integration]] - Including Lara into your existing ASP.NET Core server
 - [[Web Components]] - Developing Web Components
 - [[GDPR]] - Comments on session cookie

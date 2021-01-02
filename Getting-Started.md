@@ -1,6 +1,6 @@
 To create a sample application:
 - Create a new Console project
-- Add the NuGet package Integrative.Lara
+- Add the NuGet package `Integrative.Lara`
 - In the program.cs file, paste the following code:
 
 ```csharp

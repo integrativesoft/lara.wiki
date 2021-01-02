@@ -4,6 +4,7 @@ User interface development
 ------------------------------------------
 
 - [[Getting Started]] - Hello World sample application
+- [[Declarative Rendering]] - Creating a user interface component
 - [Sample Project](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) - Sample project with more examples
 
 Web services development

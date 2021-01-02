@@ -3,7 +3,7 @@ Lara supports development of both user interfaces and web services.
 User interface development
 ------------------------------------------
 
-- [[Hello World app]] - Hello World sample application
+- [[Getting Started]] - Hello World sample application
 - [Sample Project](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) - Sample project with more examples
 
 Web services development

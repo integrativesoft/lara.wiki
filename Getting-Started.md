@@ -3,8 +3,6 @@ To create a sample application:
 - Add the NuGet package `Integrative.Lara`
 - In the `program.cs` file, paste the following code:
 
-After that, execute and verify that your program launches a browser tab, and this tab has a clickable button that increase a counter.
-
 ```csharp
 using Integrative.Lara;
 using System;
@@ -52,6 +50,9 @@ namespace Boilerplate
     }
 }
 ```
+
+After that, execute and verify that your program launches a browser tab, and this tab has a clickable button that increase a counter.
+
 
 In the example above, we see 2 main sections of code:
 - The `Program` class with the `Main` method, which is the entry point for out program

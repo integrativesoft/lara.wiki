@@ -63,4 +63,4 @@ The main program and our component are linked to each other with this line:
             app.PublishPage("/", () => new MyCounterComponent { Value = 5 });
 ```
 
-The purpose of that line is to associate the default URL ('/') with our component. Whenever a browser requests that URL, our program will create a new instance of our component.
+The purpose of that line is to associate the default URL ('/') with our component. Whenever a browser requests that URL, our program will return a page created with a new instance of our component.

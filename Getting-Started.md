@@ -3,6 +3,8 @@ To create a sample application:
 - Add the NuGet package `Integrative.Lara`
 - In the `program.cs` file, paste the following code:
 
+After that, execute and verify that your program launches a browser tab, and this tab has a clickable button that increase a counter.
+
 ```csharp
 using Integrative.Lara;
 using System;

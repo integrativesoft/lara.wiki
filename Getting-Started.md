@@ -51,3 +51,13 @@ namespace Boilerplate
 }
 ```
 
+In the example above, we see 2 main sections of code:
+- The `Program` class with the `Main` method, which is the entry point for out program
+- the `MyCounterComponent` class, which defines a user interface component
+
+The main program and our component are linked to each other with this line:
+```csharp
+            app.PublishPage("/", () => new MyCounterComponent { Value = 5 });
+```
+
+The purpose of that line is to associate the default URL ('/') with our component. Whenever a browser requests that URL, our program will create a new instance of our component.

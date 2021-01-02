@@ -3,8 +3,6 @@ To start using Lara, create a new console application and add the NuGet library 
 Copy and paste the following code:
 
 ```csharp
-
-
 using Integrative.Lara;
 using System;
 using System.Threading.Tasks;

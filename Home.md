@@ -19,4 +19,4 @@ Advanced topics
 - [[JavaScript Integration]] - Including and executing external JavaScript
 - [[Context parameters]] - The `LaraUI.Page` and `LaraUI.Service` context variables
 - [[GDPR]] - Comments on session cookie
-- [API Reference](https://laradoc.b-cdn.net/0.9.0/index.html) - API documentation
+- [API Reference](https://laradoc.b-cdn.net/0.10.0/index.html) - API documentation

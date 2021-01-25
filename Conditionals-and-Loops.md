@@ -14,7 +14,7 @@ internal class MyComponent : WebComponent
             {
                 InnerText = "Hello!",
             }
-            .Bind(this, x => x.Render = ShowText) // We set the Render property here
+            .Bind(this, x => x.Render = ShowText) // Render property here
         };
     }
 }

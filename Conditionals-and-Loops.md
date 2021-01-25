@@ -26,6 +26,7 @@ And dynamically generate a list of elements from an observable collection:
 internal class MyList : WebComponent
 {
     private readonly ObservableCollection<string> _names = new ObservableCollection<string>();
+
     public MyList()
     {
         ShadowRoot.Children = new Node[]

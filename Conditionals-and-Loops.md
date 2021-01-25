@@ -20,27 +20,20 @@ We can toggle the presence of an element with the `Render` boolean property:
     }
 ```
 
-And dynamically generate an element's children out of an observable collection:
+And dynamically generate a list of elements from an observable collection:
 
 ```csharp
     internal class MyList : WebComponent
     {
-        public ObservableCollection<string> Names { get; }
-            = new ObservableCollection<string>();
+        private readonly ObservableCollection<string> _names = new ObservableCollection<string>();
 
         public MyList()
         {
-            ShadowRoot.BindChildren(Names, CreateRow);
-            Names.Add("Mike");
-            Names.Add("Elsa");
-        }
-
-        private Element CreateRow(string name)
-        {
-            return new HtmlDivElement
+            ShadowRoot.Children = new Node[]
             {
-                InnerText = name,
+                Fragment.ForEach(_names, (string name) => new HtmlDivElement { InnerText = name }),
             };
+            _names.Add("Sarah");
+            _names.Add("John");
         }
-    }
-```
+    }```

@@ -2,11 +2,13 @@ Lara supports developing web user interfaces under different paradigms:
 
 ### Imperative rendering (since first version)
 
-Here you write code that is similar to vanilla JavaScript, such as `Document.Body.AppendChild(...)`. But in C# and on the server. The framework connects everything behind the scenes with AJAX/WebSockets so that events triggered on the client execute code on the server which turn update the UI.
+Here you write code that is similar to vanilla JavaScript, such as `Document.Body.AppendChild(...)`.
+
+The framework connects everything behind the scenes with AJAX/WebSockets, so that events triggered on the client execute code on the server, and these reply to the thin client runtime with a differential of changes to apply on the web page.
 
 ### Imperative rendering with web components (since around version 0.4)
 
-This layer is built on top of the previous layer, and is similar to the HTML5 Web Components standard from JavaScript. Each web component has a "shadow root" where you place the actual elements that you'd like your component to print.
+The web components layer is built on top of the previous layer, and is similar to the HTML5 Web Components standard from JavaScript. As such, a web component has a "shadow root" where you place the actual elements that you'd like your component to print.
 
 Web Components let you break down web pages into higher level reusable elements.
 

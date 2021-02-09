@@ -60,7 +60,7 @@ In the example above, we see 2 main sections of code:
 
 The main program and our component are linked to each other with this line:
 ```csharp
-            app.PublishPage("/", () => new MyCounterComponent { Value = 5 });
+app.PublishPage("/", () => new MyCounterComponent { Value = 5 });
 ```
 
 The purpose of that line is to associate the default URL ('/') with our component. Whenever a browser requests that URL, our program will return a page created with a new instance of our component.

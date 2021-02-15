@@ -3,12 +3,12 @@ Lara supports declaratively rendering data using a simple syntax:
 ```csharp
 using Integrative.Lara;
 
-internal class MySimpleComponent : WebComponent
+internal class SimpleComponent : WebComponent
 {
     private string _message;
     private string Message { get => _message; set => SetProperty(ref _message, value); }
 
-    public MySimpleComponent()
+    public SimpleComponent()
     {
         Message = "My Lara app";
         ShadowRoot.Children = new Node[]

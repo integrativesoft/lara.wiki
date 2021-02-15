@@ -9,7 +9,6 @@ User interface development
 - [[Introduction to development with Lara]] - Overview of development options
 - [[Declarative Rendering]] - Creating a user interface component
 - [[Conditionals and Loops]] - Adding render conditions and loops
-- [Sample Project](https://github.com/integrativesoft/lara/tree/master/src/SampleProject) - Sample project with more examples
 
 Web services development
 ---------------------------------------

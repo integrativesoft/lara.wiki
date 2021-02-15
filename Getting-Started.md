@@ -8,7 +8,7 @@ using Integrative.Lara;
 using System;
 using System.Threading.Tasks;
 
-namespace Boilerplate
+namespace SampleApp
 {
     public static class Program
     {

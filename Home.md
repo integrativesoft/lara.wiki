@@ -10,13 +10,10 @@ Introduction
 - [[Conditionals and Loops]] - Adding render conditions and loops
 - [[Handling User Input]] - Events and input values
 
-Web services development
----------------------------------------
-- [[Web Services development]] - Developing Web Services with Lara
-
 Advanced topics
 ---------------
 - [[Multi-paradigm development]] - Overview of development options
+- [[Web Services development]] - Developing Web Services with Lara
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Session storage]] - Session storage tools
 - [[Server-side events]] - Triggering events from the server

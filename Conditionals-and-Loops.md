@@ -25,6 +25,9 @@ internal class ConditionalRenderComponent : WebComponent
 And dynamically generate a list of elements from an observable collection:
 
 ```csharp
+using Integrative.Lara;
+using System.Collections.ObjectModel;
+
 internal class MyList : WebComponent
 {
     private readonly ObservableCollection<string> _names = new ObservableCollection<string>();

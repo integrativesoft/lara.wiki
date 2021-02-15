@@ -6,7 +6,6 @@ Introduction
 ------------------------------------------
 
 - [[Getting Started]] - Hello World sample application
-- [[Introduction to development with Lara]] - Overview of development options
 - [[Declarative Rendering]] - Creating a user interface component
 - [[Conditionals and Loops]] - Adding render conditions and loops
 
@@ -16,6 +15,7 @@ Web services development
 
 Advanced topics
 ---------------
+- [[Multi-paradigm development]] - Overview of development options
 - [[Publishing files]] - Publishing static content (e.g. styles, images)
 - [[Session storage]] - Session storage tools
 - [[Server-side events]] - Triggering events from the server

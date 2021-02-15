@@ -8,6 +8,7 @@ Introduction
 - [[Getting Started]] - Hello World sample application
 - [[Declarative Rendering]] - Creating a user interface component
 - [[Conditionals and Loops]] - Adding render conditions and loops
+- [[Handling User Input]] - Events and input values
 
 Web services development
 ---------------------------------------

@@ -1,16 +1,18 @@
 Lara supports declaratively rendering data using a simple syntax:
 
 ```csharp
-    internal class MyComponent : WebComponent
-    {
-        private string _message;
-        private string Message { get => _message; set => SetProperty(ref _message, value); }
+using Integrative.Lara;
 
-        public MyComponent()
+internal class MySimpleComponent : WebComponent
+{
+    private string _message;
+    private string Message { get => _message; set => SetProperty(ref _message, value); }
+
+    public MySimpleComponent()
+    {
+        Message = "My Lara app";
+        ShadowRoot.Children = new Node[]
         {
-            Message = "My Lara app";
-            ShadowRoot.Children = new Node[]
-            {
                 new HtmlDivElement
                 {
                     Children = new Node[]
@@ -19,9 +21,9 @@ Lara supports declaratively rendering data using a simple syntax:
                             .Bind(this, x => x.InnerText = Message)
                     }
                 }
-            };
-        }
+        };
     }
+}
 ```
 
 Notice in the example above:

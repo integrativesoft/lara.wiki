@@ -1,12 +1,14 @@
 We can toggle the presence of an element with the `Render` boolean property:
 
 ```csharp
-internal class MyComponent : WebComponent
+using Integrative.Lara;
+
+internal class ConditionalRenderComponent : WebComponent
 {
     private bool _showText;
     public bool ShowText { get => _showText; set => SetProperty(ref _showText, value); }
 
-    public MyComponent()
+    public ConditionalRenderComponent()
     {
         ShadowRoot.Children = new Node[]
         {

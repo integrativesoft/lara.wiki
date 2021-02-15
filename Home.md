@@ -9,6 +9,7 @@ Introduction
 - [[Declarative Rendering]] - Creating a user interface component
 - [[Conditionals and Loops]] - Adding render conditions and loops
 - [[Handling User Input]] - Events and input values
+- [[Composing With Components]] - Creating complex applications
 
 Advanced topics
 ---------------

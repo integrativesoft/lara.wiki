@@ -33,4 +33,4 @@ internal class DocumentContextExample : WebComponent
 }
 ```
 
-When a component is created, the Document property is initially null. It becomes non-null when the element is placed on a document.
+

@@ -13,7 +13,7 @@ internal class DocumentContextExample : WebComponent
         {
             new HtmlDivElement
             {
-                InnerText = "Check the icon of this webpage"
+                InnerText = "Check the title and icon of this webpage"
             }
         };
     }
@@ -28,6 +28,10 @@ internal class DocumentContextExample : WebComponent
             Id = IconId,
             Rel = "icon",
             HRef = "https://stackoverflow.com/favicon.ico",
+        });
+        Document.Head.AppendChild(new HtmlTitleElement
+        {
+            InnerText = "Hello title",
         });
     }
 }

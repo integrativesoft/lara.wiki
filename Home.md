@@ -10,6 +10,7 @@ Introduction
 - [[Conditionals and Loops]] - Adding render conditions and loops
 - [[Handling User Input]] - Events and input values
 - [[Composing With Components]] - Creating complex applications
+- [[Accessing Context]] - Context
 
 Advanced topics
 ---------------

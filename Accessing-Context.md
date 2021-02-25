@@ -18,7 +18,8 @@ internal class DocumentContextExample : WebComponent
         };
     }
 
-    protected override void OnConnect() // our component is placed on Document
+    // OnConnect = component placed on web page
+    protected override void OnConnect()
     {
         base.OnConnect();
         var icon = Document.GetElementById(IconId);

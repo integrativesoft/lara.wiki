@@ -1,7 +1,5 @@
 Lara supports development of both user interfaces and web services.
 
-**(documentation wiki under construction)**
-
 Introduction
 ------------------------------------------
 
